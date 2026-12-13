@@ -1,18 +1,47 @@
 /* CUSTOM VISUAL EFFECTS */
 
 /* STEP 6: Set the base font for body copy */
+:root {
+/* Base font for body copy */
+  --bs-body-font-family: "Jost", sans-serif;
+  --bs-body-font-size: 1rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.6;
+ 
 
 
 /* STEP 8: Set primary and secondary theme colours */
+/* Primary and secondary colours */
+  --bs-primary: #BA1200;
+  --bs-primary-rgb: 186, 18, 0;
+  --bs-secondary: #C8E0F4;
+  --bs-secondary-rgb: 200, 224, 244; 
 
 /* STEP 9: Set default text colour and background colour of the page body */
-
+ /* Default text colour and body background colour */
+  --bs-body-color: #8C8C8C;
+  --bs-body-bg: #031927;
 /* STEP 10: Add a few more variables for Bootstrap colour classes, then proceed to index.html for next step */
-
+  /* Overriding other Bootstrap colour classes */
+  --bs-dark: #010d14;
+  --bs-dark-rgb: 1, 13, 20;
+  --bs-light: #C8E0F4;
+  --bs-light-rgb: 200, 224, 244;
+  --bs-info: #C8E0F4;
+  --bs-info-rgb: 200, 224, 244;
+}
 
 /* STEP 7: Set the font for the headings */
 
-
+/* Fonts for Headings
+-------------------------------------------------- */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "Share Tech", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 
 /* Other Details
 -------------------------------------------------- */
