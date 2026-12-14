@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <!-- Meta tag which helps ensure page adapts to various screen sizes (responsive) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scott McCrindle | Portfolio</title>
+    <title>Nazym Kairbekova | Portfolio</title>
     <!-- Icon for browser tab and favourites -->
-    <link rel="icon" href="img/Game_controller_with_wire_Pinhead_icon.svg">
+    <link rel="icon" href="img/Icon.png" type="image/png">
     <!-- STEP 1: Download this repository (you've done that if you're reading this) -->
     <!-- STEP 2: Create a new remote repository on GitHub called portfolio-themed, then come back here -->
     <!-- STEP 3: Log in to GitHub here in Visual Studio Code, then verify your user.name and user.email for Git in the Terminal -->
@@ -28,7 +28,7 @@
                 <h1>
                     <a class="navbar-brand fw-bold text-primary" href="#">
                         <img src="img/Logo.PNG" alt="Logo" width="60" height="60" class="d-inline-block align-text-middle me-2">
-                        Scott McCrindle | Portfolio
+                        Nazym Kairbekova | Portfolio
                     </a>
                 </h1>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -40,13 +40,19 @@
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#projects" role="button" aria-expanded="false">Projects</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#project-1">Urban Chaos</a></li>
-                                <li><a class="dropdown-item" href="#project-2">UAP Encounter</a></li>
+                                <li><a class="dropdown-item" href="#project-1">Stagnation</a></li>
+                                <li><a class="dropdown-item" href="#project-2">Buried Beyond Orbit</a></li>
+                            </ul>
+                        </li>    
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#Gallery" role="button" aria-expanded="false">Gallery</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#gallery-1">3D Art</a></li>
+                                <li><a class="dropdown-item" href="#gallery-2">2D Game Assets</a></li>
+                                <li><a class="dropdown-item" href="#gallery-3">Personal Work</a></li>
                             </ul>
                         </li>                       
-                        <li class="nav-item"><a class="nav-link" href="#playable">Playable</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#trailer">Trailer</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
@@ -55,68 +61,6 @@
         </nav>
     </header>
     <main class="container mt-5 pt-2">
-        <section id="hero" class="my-5">
-            <div id="heroCarousel" class="carousel slide shadow-lg rounded overflow-hidden border border-secondary"
-                data-bs-ride="carousel">
-                <div class="carousel-inner">
- 
-                    <!-- Slide 1 -->
-                    <div class="carousel-item active">
-                        <figure class="m-0 position-relative">
-                            <img src="https://picsum.photos/id/1067/1920/1080" class="d-block w-100 hero-carousel-img"
-                                alt="Urban Chaos - Screenshot">
-                            <figcaption
-                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
-                                <h2 class="text-info">Urban Chaos</h2>
-                                <p class="lead text-light d-md-block">Lead Systems & Combat Designer — Built in Unreal
-                                    Engine 5.</p>
-                                <a href="#project-1" class="btn btn-info fw-bold me-2">Jump to Details</a>
-                            </figcaption>
-                        </figure>
-                    </div>
- 
-                    <!-- Slide 2 -->
-                    <div class="carousel-item">
-                        <figure class="m-0 position-relative">
-                            <img src="https://picsum.photos/id/1015/1920/1080" class="d-block w-100 hero-carousel-img"
-                                alt="Aetheria: Fragmented - Screenshot">
-                            <figcaption
-                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
-                                <h2 class="text-warning">UAP Encounter</h2>
-                                <p class="lead text-light d-md-block">Environmental Level Designer — Built in Unity 3D.
-                                </p>
-                                <a href="#project-2" class="btn btn-warning fw-bold me-2">Jump to Details</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-                    <!-- Slide 3 -->
-                    <div class="carousel-item">
-                        <figure class="m-0 position-relative">
-                            <img src="https://picsum.photos/id/6/5000/3333" class="d-block w-100 hero-carousel-img"
-                                alt="Developer's desktop photo">
-                            <figcaption
-                                class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 p-4 rounded-3 text-start mb-4 m-0">
-                                <h2 class="text-danger">Arcade Classic Recreation</h2>
-                                <p class="lead text-light d-md-block">Playable 2D Breakout-type Arcade Game — Built with
-                                    Phaser.</p>
-                                <a href="#playable" class="btn btn-danger fw-bold me-2">Play in Browser</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-                </div>
-                <!-- Carousel Controls -->
-                <button class="carousel-control-prev text-light" type="button" data-bs-target="#heroCarousel"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
-                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
-                </button>
-            </div>
-        </section>
-
         <section id="projects" class="my-5">
             <h2 class="border-bottom border-secondary pb-2 mb-4">Featured Projects</h2>
  
@@ -124,20 +68,18 @@
                 <!-- Project 1 -->
                 <div class="col-md-6" id="project-1">
                     <div class="card bg-dark h-100 shadow-sm">
-                        <img src="https://picsum.photos/id/1067/800/450" class="card-img-top" alt="Project 1 Media">
+                        <img src="img/Stagnation.png" class="card-img-top" alt="Project 1 Media">
                         <div class="card-body">
-                            <h3 class="card-title text-info">Urban Chaos</h3>
-                            <p class="card-text text-secondary">Unreal Engine 5 | C++ & Blueprints | Team of 4</p>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed core
-                                combat stamina loop, boss AI behavior trees, and spatial weapon hitboxes.</p>
+                            <h3 class="card-title text-info">Stagnation</h3>
+                            <p class="card-text text-secondary">Unity 2D | C# | Team of 7</p>
+                            <p class="card-text"> A 2D platformer made as a group project for our Game Design and Simulation course at Georgian college in our first year.</p>
                             <ul>
-                                <li>Implemented dynamic enemy scaling system.</li>
-                                <li>Authored full Game Design Document (GDD).</li>
+                                <li>Worked on art concepts and assets</li>
+                                <li>Programmed and designed parts of the menus and HUD</li>
                             </ul>
                         </div>
                         <div class="card-footer bg-transparent border-0 pb-3">
-                            <a href="#" class="btn btn-outline-info btn-sm">GitHub Repo</a>
-                            <a href="#" class="btn btn-outline-light btn-sm">Download GDD (PDF)</a>
+                            <a href="https://vetuscorvus.itch.io/stagnation" class="btn btn-outline-light btn-sm">Play on itch.io</a>
                         </div>
                     </div>
                 </div>
@@ -145,59 +87,530 @@
                 <!-- Project 2 -->
                 <div class="col-md-6" id="project-2">
                     <div class="card bg-dark h-100 shadow-sm">
-                        <img src="https://picsum.photos/id/1015/800/450" class="card-img-top" alt="Project 2 Media">
+                        <img src="img/BuriedBeyondOrbit.png" class="card-img-top" alt="Project 2 Media">
                         <div class="card-body">
-                            <h3 class="card-title text-warning">UAP Encounter</h3>
-                            <p class="card-text text-secondary">Unity 3D | C# | Solo Project</p>
-                            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Built a
-                                3-level atmospheric puzzle platformer focused on light and shadow manipulation
-                                mechanics.</p>
+                            <h3 class="card-title text-warning">Buried Beyond Orbit (Work in Progress)</h3>
+                            <p class="card-text text-secondary">Unreal Engine 5 | Blueprints | Team of 8</p>
+                            <p class="card-text">A 3D platformer made as a group project for our Game Design and Simulation course at Georgian college in our second year.</p>
                             <ul>
-                                <li>Designed level grayboxes and puzzle pacing.</li>
-                                <li>Created custom HLSL shader effects for light orbs.</li>
+                                <li>Worked on art concepts and assets</li>
+                                <li>Programmed and designed parts of the menus and HUD</li>
                             </ul>
                         </div>
                         <div class="card-footer bg-transparent border-0 pb-3">
-                            <a href="#" class="btn btn-outline-warning btn-sm">Post-Mortem</a>
-                            <a href="#" class="btn btn-outline-light btn-sm">Level Layout Specs</a>
                         </div>
                     </div>
                 </div>
             </div>            
         </section>
 
-        <section id="playable" class="my-5">
-            <h2 class="border-bottom border-secondary pb-2 mb-4">Playable Build</h2>
+        <section id="gallery" class="my-5">
+            <h2 class="border-bottom border-secondary pb-2 mb-4"  id="gallery-1">Gallery</h2>
             <div class="card bg-dark shadow-lg p-3 border border-secondary">
                 <div class="card-body">
-                    <h3 class="card-title mb-2 text-info">Arcade Classic Recreation</h3>
+                    <h3 class="card-title mb-2 text-info">3D Artwork</h3>
                     <p class="card-text text-secondary mb-3">
-                        Open-source version of the classic Breakout arcade hit built with Phaser.
+                        Low poly 3D models I made in Blender
                     </p>
                     <!-- Responsive Bootstrap Iframe Wrapper -->
-                    <div class="ratio ratio-4x3 rounded overflow-hidden border border-secondary arcade-bg">
-                        <!-- Mozilla / Phaser 3 Open Source Content Kit Demo -->
-                        <iframe src="https://end3r.github.io/Gamedev-Phaser-Content-Kit/demos/lesson16.html"
-                            title="Phaser Breakout Game Demo" allowfullscreen loading="lazy"></iframe>
+                    <div class="row g-4 justify-content-center pb-4" >
+                        <div class="col-md-5">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal2">
+                            <div class="ratio ratio-1x1 rounded overflow-hidden border border-secondary">
+                                <img src="img/Cat.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal2" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Cat.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-5">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal3">
+                            <div class="ratio ratio-1x1 rounded overflow-hidden border border-secondary">
+                                <img src="img/3DModelingCharacter.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal3" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/3DModelingCharacter.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="row g-4 justify-content-center pb-4">
+                        <div class="col-md-9">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal4">
+                            <div class="rounded overflow-hidden border border-secondary">
+                                <img src="img/Room.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal4" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Room.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-md-4">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal5">
+                            <div class="ratio ratio-1x1 rounded overflow-hidden border border-secondary">
+                                <img src="img/Cup.png" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal5" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Cup.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-4">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal6">
+                            <div class="ratio ratio-1x1 rounded overflow-hidden border border-secondary">
+                                <img src="img/Bottle.png" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal6" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Bottle.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-4">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal7">
+                            <div class="ratio ratio-1x1 rounded overflow-hidden border border-secondary">
+                                <img src="img/CoffeeCup.png" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal7" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/CoffeeCup.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
                     </div>
                 </div>
+                
+            </div>
+            <div class="card bg-dark shadow-lg p-3 border border-secondary" id="gallery-2">
+                <div class="card-body">
+                    <h3 class="card-title mb-2 text-info">2D Game Assets</h3>
+                    <p class="card-text text-secondary mb-3">
+                        2D game assets I made for Stagnation
+                    </p>
+                    <!-- Responsive Bootstrap Iframe Wrapper -->
+                    <div class="row g-4 justify-content-center pb-4 align-items-center" >
+                        <div class="col-md-6">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal8">
+                            <div class=" rounded">
+                                <img src="img/BG.PNG" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal8" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/BG.PNG" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    
+                        <div class="col-md-5">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal10">
+                            <div class="rounded">
+                                <img src="img/PauseMenu.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal10" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/PauseMenu.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="row g-4 justify-content-center align-items-center pb-4">
+                        
+                        <div class="col-md-5">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal9">
+                            <div class="rounded">
+                                <img src="img/HUD.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal9" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/HUD.png" class="img-fluid" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        
+                        <div class="col-md-5">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal11">
+                            <div class=" rounded">
+                                <img src="img/Tree.png" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal11" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Tree.png" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4 justify-content-center align-items-center pb-4">
+                        
+                        <div class="col-md-3">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal92">
+                            <div class="rounded">
+                                <img src="img/Board.GIF" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal92" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/Board.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-2">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal82">
+                            <div class="rounded">
+                                <img src="img/FSStand.PNG" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal82" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/FSStand.PNG" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-5">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal72">
+                            <div class="rounded">
+                                <img src="img/FSJump.PNG" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal72" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/FSJump.PNG" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+
+
+                    </div>
+                    
+                    <div class="row g-4 justify-content-center align-items-end pb-4">
+                        
+                        <div class="col-md-3">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal63">
+                            <div class="rounded">
+                                <img src="img/FSDeath.GIF" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal63" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/FSDeath.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-3">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal62">
+                            <div class="rounded ">
+                                <img src="img/FSFly.GIF" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal62" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/FSFly.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-2">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal60">
+                            <div class="rounded">
+                                <img src="img/FSIdle.GIF" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal60" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/FSIdle.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        
+                        <div class="col-md-3">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal12">
+                            <div class="rounded">
+                                <img src="img/FSRun.GIF" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover pixel-art">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal12" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0">
+                                        <img src="img/FSRun.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+
+
+                    </div>
+                    <div class="row g-4 justify-content-center align-items-end pb-4">
+  
+                    <!-- Item 1: KingDeath -->
+                    <div class="col-md-3">
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#modalKingDeath">
+      <div class="rounded">
+        <img src="img/KingDeath.GIF" alt="King Death" class="w-100 h-100 object-fit-cover pixel-art">
+      </div>
+    </a>
+    <div class="modal fade" id="modalKingDeath" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body p-0">
+            <img src="img/KingDeath.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="King Death Full">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 2: KnightWalk -->
+  <div class="col-md-2">
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalKnightWalk">
+      <div class="rounded">
+        <img src="img/KnightWalk.GIF" alt="Knight Walk" class="w-100 h-100 object-fit-cover pixel-art">
+      </div>
+    </a>
+    <div class="modal fade" id="modalKnightWalk" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body p-0">
+            <img src="img/KnightWalk.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Knight Walk Full">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Item 3: KnightAttack (Changed from col-md-4 to col-md-3) -->
+  <div class="col-md-3">
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalKnightAttack">
+      <div class="rounded">
+        <img src="img/KnightAttack.GIF" alt="Knight Attack" class="w-100 h-100 object-fit-cover pixel-art">
+      </div>
+    </a>
+    <div class="modal fade" id="modalKnightAttack" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body p-0">
+            <img src="img/KnightAttack.GIF" class="w-100 d-block pixel-art modal-pixel-img" alt="Knight Attack Full">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Item 4: Witch -->
+  <div class="col-md-3">
+    <a href="#" data-bs-toggle="modal" data-bs-target="#modalWitch">
+      <div class="rounded">
+        <img src="img/Witch.PNG" alt="Witch" class="w-100 h-100 object-fit-cover pixel-art">
+      </div>
+    </a>
+    <div class="modal fade" id="modalWitch" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body p-0">
+            <img src="img/Witch.PNG" class="w-100 d-block pixel-art modal-pixel-img" alt="Witch Full">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+                    </div>
+                    
+                </div>
+                <div class="card bg-dark shadow-lg p-3 border border-secondary"id="gallery-3">
+                <div class="card-body">
+                    <h3 class="card-title mb-2 text-info">Personal Work</h3>
+                    <p class="card-text text-secondary mb-3">
+                        Drawings I made outside of school for fun
+                    </p>
+                    <!-- Responsive Bootstrap Iframe Wrapper -->
+                    <div class="row g-4 justify-content-center pb-4" >
+                        <div class="col-md-8">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal90">
+                            <div class=" rounded overflow-hidden border border-secondary">
+                                <img src="img/Space.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal90" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content  bg-transparent border-0 ">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Space.png" class="modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="row g-4 justify-content-center align-items-end pb-4">
+                        <div class="col-md-4">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal94">
+                            <div class="rounded overflow-hidden border border-secondary">
+                                <img src="img/Flower.png" alt="Gallery Image 2" class="img-fluid rounded">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal94" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content  bg-transparent border-0 ">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Flower.png" class="modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        
+                        <div class="col-md-5">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal97">
+                            <div class=" rounded overflow-hidden border border-secondary">
+                                <img src="img/Fire.PNG" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal97" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Fire.PNG" class="modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                    
+                    <div class="row g-4 justify-content-center align-items-end">
+                        <div class="col-md-5">
+                            
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal95">
+                            <div class="rounded overflow-hidden border border-secondary">
+                                <img src="img/Rose.PNG" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal95" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg ">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Rose.PNG" class="modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-4">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#imageModal96">
+                            <div class="rounded overflow-hidden border border-secondary">
+                                <img src="img/Red.PNG" alt="Gallery Image 4" class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </a>
+                        <div class="modal fade" id="imageModal96" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-lg">
+                                <div class="modal-content bg-transparent border-0">
+                                    <div class="modal-body p-0 ">
+                                        <img src="img/Red.PNG" class="modal-pixel-img" alt="Full size image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                
             </div>
         </section>
 
-        <section id="trailer" class="my-5">
-            <h2 class="border-bottom border-secondary pb-2 mb-4">Gameplay Trailer</h2>
-            <div class="card bg-dark  shadow-lg p-3 border border-secondary">
-                <div class="card-body">
-                    <h3 class="card-title mb-2 text-info">Minecraft Parkour Showcase</h3>
-                    <p class="card-text text-secondary mb-3">
-                        Creative Commons gameplay footage demonstration for video embedding workflows.
-                    </p>
-                    <div class="ratio ratio-16x9 rounded overflow-hidden border border-secondary">
-                        <iframe width="560" height="315" src="https://www.youtube.com/embed/ZCPt78a1eLc?si=JDH2_BU9CWPczpxx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
 
         <section id="skills" class="my-5">
             <h2 class="border-bottom border-secondary pb-2 mb-4">Technical & Design Skills</h2>
@@ -205,22 +618,23 @@
                 <div class="col-md-4">
                     <div class="p-3 bg-dark rounded border border-secondary h-100">
                         <h3 class="text-primary fs-5">Engines & Tools</h3>
-                        <p class="mb-0">Unreal Engine 5, Unity 3D, Godot, Blender (Blockout), FMOD</p>
+                        <p class="mb-0">Unreal Engine 5, Unity 2D, Blender, Photoshop</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="p-3 bg-dark rounded border border-secondary h-100">
                         <h3 class="text-primary fs-5">Languages</h3>
-                        <p class="mb-0">C++, C#, Blueprints, Python, HTML5/CSS3</p>
+                        <p class="mb-0">C++, C#, Blueprints</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="p-3 bg-dark rounded border border-secondary h-100">
                         <h3 class="text-primary fs-5">Design & Workflow</h3>
-                        <p class="mb-0">Git/GitHub, System Balance, Level Design Grayboxing, Rapid Prototyping</p>
+                        <p class="mb-0">Git/GitHub, DevOps</p>
                     </div>
                 </div>
-            </div>            
+                
+            </div>     
         </section>
 
         <section id="about" class="my-5">
@@ -228,12 +642,18 @@
             <div class="card bg-dark shadow-lg border border-secondary p-4">
                 <div class="row g-4 align-items-center">
                     <div class="col-md-3 text-center">
-                        <img src="https://picsum.photos/id/64/400/400" alt="Developer Profile Photo" class="img-fluid rounded border border-secondary shadow-sm" id="profilePic">
+                        <img src="img/Me.png" alt="Developer Profile Photo" class="img-fluid rounded border border-secondary shadow-sm" id="profilePic">
                     </div>
                     <div class="col-md-9">
-                        <h3 class="card-title text-info mb-2">Scott McCrindle</h3>
-                        <p class="text-secondary fw-semibold mb-3">Game Designer & Systems Developer</p>
-                        <p class="card-text">I specialize in crafting engaging gameplay mechanics, rapid prototyping, and balanced game systems. With a background in modular level design and software architecture, I focus on building responsive player experiences across both 2D and 3D pipelines.
+                        <h3 class="card-title text-info mb-2">Nazym Kairbekova</h3>
+                        <p class="text-secondary fw-semibold mb-3">Game Designer & Artist</p>
+                        <p class="card-text">I had a big interest in games since I was a child, playing Wii with my siblings. During my school years I only focused on the art aspect of making a game, but towards the end started exploring the concept of Game Design, which intrigued me, so chose it as my major in college.
+                        </p>
+                          <p class="card-text">
+                        I hope to keep improving my skills in both art and programming, and work on games that make people feel emotions I feel when playing my favourite games.
+                        </p>
+                          <p class="card-text">
+                        I specialize in making 2D and 3D game assets, making concept art. I focus on visual engagement in games I work on.
                         </p>
                     </div>
                 </div>
@@ -249,12 +669,11 @@
         <div class="container text-center">
             <p class="mb-2">Get in touch for game jams, collaborations, or internships!</p>
             <div class="mb-3">
-                <a href="mailto:me@mydomain.com" class="btn btn-primary btn-sm me-2">Email Me</a>
-                <a href="#" class="btn btn-outline-light btn-sm me-2">GitHub</a>
-                <a href="#" class="btn btn-outline-light btn-sm me-2">itch.io</a>
-                <a href="#" class="btn btn-outline-light btn-sm">LinkedIn</a>
+                <a href="mailto:nazym.z.kairbekova@gmail.com" class="btn btn-primary btn-sm me-2">Email Me</a>
+                <a href="https://nepetapl.itch.io/" class="btn btn-outline-light btn-sm me-2">itch.io</a>
+                <a href="https://www.linkedin.com/in/nazym-kairbekova-36927443b" class="btn btn-outline-light btn-sm">LinkedIn</a>
             </div>
-            <small class="text-secondary">&copy; 2026 Your Name. Built with Bootstrap 5 & Hosted on GitHub
+            <small class="text-secondary">&copy; 2026 Nazym Kairbekova. Built with Bootstrap 5 & Hosted on GitHub
                 Pages.</small>
         </div>
     </footer>

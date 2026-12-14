@@ -31,6 +31,17 @@
   --bs-info-rgb: 200, 224, 244;
 }
 
+.pixel-art {
+  image-rendering: pixelated; /* Chrome, Edge, Safari */
+  image-rendering: crisp-edges; /* Firefox */
+}
+
+.modal-pixel-img {
+  width: 100%;
+  max-height: 85vh; /* Caps height at 85% of the screen so it never scrolls */
+  object-fit: contain; /* Keeps the full sprite visible without cropping or stretching */
+  display: block;
+}
 /* STEP 7: Set the font for the headings */
 
 /* Fonts for Headings
